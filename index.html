@@ -1543,7 +1543,7 @@ if('serviceWorker' in navigator){
 
 function estadoPushHTML(d){
   if(!d.activo) return '<p class="small muted" style="margin:0">El administrador todavía no conectó Firebase, que es el servicio que envía las notificaciones.</p>';
-  if(dentroDeAppsScript()) return '<p class="small" style="margin:0">Para recibir notificaciones abra la app desde <b>moydominguez044-stack.github.io/AppIglesia</b> e instálela en su teléfono.</p>';
+  if(dentroDeAppsScript()) return '<p class="small" style="margin:0">Para recibir notificaciones abra la app desde <b>app.iglesiabiblicaviviendoporfe.org</b> e instálela en su teléfono.</p>';
   if(esIOS() && !appInstalada()) return '<p class="small" style="margin:0 0 6px"><b>En iPhone</b> primero instale la app:</p><ol class="small" style="margin:0;padding-left:20px"><li>Toque el botón <b>Compartir</b> de Safari (el cuadro con la flecha).</li><li>Elija <b>Agregar a pantalla de inicio</b>.</li><li>Abra la app desde el ícono nuevo y vuelva aquí.</li></ol><p class="tiny muted" style="margin:6px 0 0">Necesita iOS 16.4 o más reciente.</p>';
   if(!pushSoportado()) return '<p class="small" style="margin:0">Este navegador no permite notificaciones. Abra la app en <b>Chrome</b>.</p>';
   if(Notification.permission==='denied') return '<p class="small" style="margin:0">Las notificaciones están <b>bloqueadas</b> para esta app. Toque el candado junto a la dirección (o Configuración del sitio) → <b>Notificaciones</b> → <b>Permitir</b>, y vuelva a esta pantalla.</p>';
